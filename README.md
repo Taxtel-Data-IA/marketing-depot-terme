@@ -29,11 +29,7 @@ Une banque souhaite identifier les clients susceptibles de souscrire à un **dé
 
 ## 🔍 Démarche
 
-```mermaid
-flowchart LR
-  A[📥 Données] --> B[🔎 EDA et tests] --> C[🧹 Nettoyage] --> D[⚙️ Préprocessing]
-  D --> E[🤖 Modèles] --> F[🎛️ GridSearchCV] --> G[💡 SHAP]
-```
+📥 Données → 🔎 EDA et tests → 🧹 Nettoyage → ⚙️ Préprocessing → 🤖 Modèles → 🎛️ GridSearchCV → 💡 SHAP
 
 - Tests statistiques (ANOVA, Chi²) entre chaque variable et la cible
 - Suppression de `contact` et `poutcome`, traitement des valeurs `unknown`
