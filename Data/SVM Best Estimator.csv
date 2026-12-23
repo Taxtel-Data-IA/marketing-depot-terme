@@ -1,0 +1,11 @@
+Model;SVM Best Estimator
+Best Parameters;{'C': 1.0, 'gamma': 1.0, 'kernel': 'rbf'}
+Training Accuracy;98.51886681556365
+Test Accuracy;70.19275975552421
+Training Precision Classe 1;98.48145382125965
+Test Precision Classe 1;63.184438040345825
+Training Recall classe 1;98.38348669485202
+Test Recall classe 1;87.7
+Diff Rate Fit Recall;10.68
+Training F1 classe 1;98.43244588206022
+Test F1 classe 1;73.45058626465661

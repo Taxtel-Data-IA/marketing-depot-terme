@@ -1,0 +1,11 @@
+Model;GBC Best Estimator;RF Best Estimator;SVM Best Estimator;SVM Predict Proba
+Best Parameters;{'learning_rate': 0.05, 'loss': 'log_loss', 'max_depth': 5, 'max_features': 'sqrt', 'min_samples_leaf': 5, 'min_samples_split': 10, 'n_estimators': 500, 'subsample': 0.9};{'criterion': 'entropy', 'max_depth': 14, 'max_features': 'sqrt', 'n_estimators': 125};{'C': 1.0, 'gamma': 1.0, 'kernel': 'rbf'};{'C': 1.0, 'gamma': 1.0, 'kernel': 'rbf'}
+Training Accuracy;90.5254;92.7471;98.5189;98.5189
+Test Accuracy;84.015;83.4979;70.1928;68.2652
+Training Precision Classe 1;88.5769;90.9331;98.4815;98.4815
+Test Precision Classe 1;82.2266;80.0741;63.1844;60.6697
+Training Recall classe 1;91.7931;94.0313;98.3835;98.3835
+Test Recall classe 1;84.2;86.4;87.7;92.4
+Diff Rate Fit Recall;7.59;7.63;10.68;5.9835
+Training F1 classe 1;90.1563;92.4563;98.4324;98.4324
+Test F1 classe 1;83.2016;83.1169;73.4506;73.2461

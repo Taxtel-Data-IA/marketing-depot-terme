@@ -1,0 +1,11 @@
+Model;RF Best Estimator
+Best Parameters;{'criterion': 'entropy', 'max_depth': 14, 'max_features': 'sqrt', 'n_estimators': 125}
+Training Accuracy;92.74714940637122
+Test Accuracy;83.49788434414668
+Training Precision Classe 1;90.93314093314093
+Test Precision Classe 1;80.07414272474513
+Training Recall classe 1;94.0313354886844
+Test Recall classe 1;86.4
+Diff Rate Fit Recall;7.63
+Training F1 classe 1;92.45629050006113
+Test F1 classe 1;83.11688311688312

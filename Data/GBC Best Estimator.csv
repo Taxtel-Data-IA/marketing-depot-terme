@@ -1,0 +1,11 @@
+Model;GBC Best Estimator
+Best Parameters;{'learning_rate': 0.05, 'loss': 'log_loss', 'max_depth': 5, 'max_features': 'sqrt', 'min_samples_leaf': 5, 'min_samples_split': 10, 'n_estimators': 500, 'subsample': 0.9}
+Training Accuracy;90.5254496297167
+Test Accuracy;84.0150446638458
+Training Precision Classe 1;88.57691384689225
+Test Precision Classe 1;82.2265625
+Training Recall classe 1;91.79308629694106
+Test Recall classe 1;84.2
+Diff Rate Fit Recall;7.59
+Training F1 classe 1;90.15632633121642
+Test F1 classe 1;83.20158102766798

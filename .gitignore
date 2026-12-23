@@ -1,0 +1,26 @@
+# Environnements
+.venv/
+venv/
+*_venv/
+
+# Python et Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Éditeurs et système
+.vscode/
+.DS_Store
+.~lock.*
+~$*
+
+# Copies de travail et documents sources
+*.bak/
+*.bak
+*.old.txt
+*.docx
+*.xml

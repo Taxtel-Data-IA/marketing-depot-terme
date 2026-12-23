@@ -1,0 +1,11 @@
+Model;RF Best Estimator 2
+Best Parameters;{'criterion': 'gini', 'max_depth': 14, 'max_features': 'sqrt', 'n_estimators': 140}
+Training Accuracy;85.57658398965557
+Test Accuracy;71.03902209685002
+Training Precision Classe 1;93.93081761006289
+Test Precision Classe 1;75.46419098143235
+Training Recall classe 1;74.28500373041533
+Test Recall classe 1;56.89999999999999
+Diff Rate Fit Recall;17.39
+Training F1 classe 1;82.96069990279128
+Test F1 classe 1;64.88027366020525

@@ -1,0 +1,11 @@
+Model;SVM Predict Proba
+Best Parameters;{'C': 1.0, 'gamma': 1.0, 'kernel': 'rbf'}
+Training Accuracy;98.51886681556365
+Test Accuracy;68.26516220028209
+Training Precision Classe 1;98.48145382125965
+Test Precision Classe 1;60.669730794484565
+Training Recall classe 1;98.38348669485202
+Test Recall classe 1;92.4
+Diff Rate Fit Recall;5.983486694852025
+Training F1 classe 1;98.43244588206022
+Test F1 classe 1;73.24613555291319
