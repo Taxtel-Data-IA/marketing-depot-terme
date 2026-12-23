@@ -7,17 +7,17 @@
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4.2-F7931E?logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-bientôt-FF4B4B?logo=streamlit&logoColor=white)
+[![Streamlit](https://img.shields.io/badge/Streamlit-voir_le_projet-FF4B4B?logo=streamlit&logoColor=white)](https://github.com/Taxtel-Data-IA/marketing-depot-terme-streamlit)
 
 </div>
 
-> 🎓 Projet réalisé dans le cadre de la formation Data Analyst (promotion d’octobre 2023). Au-delà de la modélisation, il nous a permis de développer nos propres fonctions de traitement, réunies dans [`src/`](src/).
+> 🎓 Projet réalisé dans le cadre de la formation Data Analyst de [Liora](https://liora.io/) (ex-DataScientest), promotion d’octobre 2023. Au-delà de la modélisation, il nous a permis de développer nos propres fonctions de traitement, réunies dans [`src/`](src/).
 
-> 🚀 **Prochainement :** le déploiement d’une présentation interactive du projet avec Streamlit. Cette version est consacrée à la modélisation sous Python.
+> <img src="https://cdn.simpleicons.org/streamlit" width="18" alt="Streamlit"> **Application interactive :** découvrez la [présentation Streamlit de ce projet](https://github.com/Taxtel-Data-IA/marketing-depot-terme-streamlit), axée sur le data storytelling. Le présent dépôt est consacré à la modélisation sous Python.
 
-📄 **[Consulter le rapport complet (PDF)](docs/Rapport_Projet_Marketing.pdf)**
+> 📑 **[Consulter le rapport complet (PDF)](docs/Rapport_Projet_Marketing.pdf)**
 
-## 📌 Sommaire
+## 📚 Sommaire
 [Contexte](#-contexte-et-objectif) · [Démarche](#-démarche) · [Résultats](#-résultats) · [Recommandations](#-recommandations) · [Arborescence](#-arborescence) · [Fonctions](#-fonctions-développées) · [Installation](#%EF%B8%8F-installation) · [Équipe](#-team-projet-marketing)
 
 ## 🎯 Contexte et objectif
