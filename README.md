@@ -7,7 +7,8 @@
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4.2-F7931E?logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-[![Streamlit](https://img.shields.io/badge/Streamlit-voir_le_projet-FF4B4B?logo=streamlit&logoColor=white)](https://github.com/Taxtel-Data-IA/marketing-depot-terme-streamlit)
+[![Projet Streamlit](https://img.shields.io/badge/Streamlit-voir_le_projet-FF4B4B?logo=streamlit&logoColor=red)](https://github.com/Taxtel-Data-IA/marketing-depot-terme-streamlit)
+[![Streamlit](https://img.shields.io/badge/Streamlit-voir_le_site-FF4B4B?logo=streamlit&logoColor=white)]([https://github.com/Taxtel-Data-IA/marketing-depot-terme-streamlit])
 
 </div>
 
